@@ -146,7 +146,7 @@ const REELS = [
 ];
 
 const CATEGORY_META = {
-  "rings":          { label: "Rings",            img: "https://i.postimg.cc/zf80z96M/480c88e8-c107-41e6-941a-7f411518520b.png" },
+  "rings":          { label: "Rings",            img: "https://i.postimg.cc/J7T188D7/480c88e8-c107-41e6-941a-7f411518520b.png" },
   "necklaces":      { label: "Necklaces",        img: "https://i.postimg.cc/bvSkjLNg/7df44869-3bfd-4c2a-9458-b75c56fb1d68.png" },
   "earrings":       { label: "Earrings",         img: "https://i.postimg.cc/PfyL90Qh/baa136c7-afd2-483e-80f5-357d507565ca.png" },
   "bracelets":      { label: "Bracelets",        img: "https://i.postimg.cc/zGs3TN8p/20ea2ff4-7384-4c67-9402-3997f0f0cb7c.png" },
